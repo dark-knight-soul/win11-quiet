@@ -60,3 +60,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 - [RESOURCES.md](docs/RESOURCES.md) — что ест память в Windows 11.
 
 Проверено на одном ПК и одной сборке (26300.10251). Используйте на свой риск. Лицензия — [MIT](LICENSE).
+
+## English
+
+Quiet Windows 11 Pro: privacy and debloat scripts that use only documented settings, with a one-command rollback and honest before/after measurements (it frees about 0.35 GB of RAM and does **not** make the PC noticeably faster). Docs and script output are in Russian. Start with `privacy\Set-Privacy.ps1 -WhatIf`, which changes nothing.
