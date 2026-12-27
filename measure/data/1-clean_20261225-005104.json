@@ -1,0 +1,127 @@
+{
+    "Label":  "1-clean",
+    "TakenAt":  "2026-12-25T00:51:02",
+    "Windows":  "Майкрософт Windows 11 Pro, сборка 26300.9457",
+    "Processor":  "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "MemoryTotalGb":  31.1,
+    "UptimeMinutes":  5,
+    "Seconds":  180,
+    "MemoryUsedGb":  3.49,
+    "MemoryCommittedGb":  2.98,
+    "MemoryStandbyGb":  1.62,
+    "Processes":  150,
+    "Threads":  1650,
+    "ServicesRunning":  94,
+    "CpuPercent":  0.26,
+    "DiskWriteMb":  2.2,
+    "DiskReadMb":  1.9,
+    "NetSentKb":  0,
+    "NetReceivedKb":  0,
+    "SystemDriveUsedGb":  39.3,
+    "BootSeconds":  22.9,
+    "SevenZipMips":  null,
+    "TopMemory":  [
+                      {
+                          "Name":  "svchost",
+                          "Mb":  284
+                      },
+                      {
+                          "Name":  "MsMpEng",
+                          "Mb":  218
+                      },
+                      {
+                          "Name":  "Secure System",
+                          "Mb":  129
+                      },
+                      {
+                          "Name":  "powershell",
+                          "Mb":  120
+                      },
+                      {
+                          "Name":  "msedgewebview2",
+                          "Mb":  100
+                      },
+                      {
+                          "Name":  "dwm",
+                          "Mb":  69
+                      },
+                      {
+                          "Name":  "WmiPrvSE",
+                          "Mb":  44
+                      },
+                      {
+                          "Name":  "msedge",
+                          "Mb":  42
+                      },
+                      {
+                          "Name":  "explorer",
+                          "Mb":  37
+                      },
+                      {
+                          "Name":  "StartMenuExperienceHost",
+                          "Mb":  37
+                      },
+                      {
+                          "Name":  "SearchHost",
+                          "Mb":  27
+                      },
+                      {
+                          "Name":  "OneDrive",
+                          "Mb":  26
+                      },
+                      {
+                          "Name":  "GigabyteDownloadAssistant",
+                          "Mb":  24
+                      },
+                      {
+                          "Name":  "MpDefenderCoreService",
+                          "Mb":  9
+                      },
+                      {
+                          "Name":  "SearchIndexer",
+                          "Mb":  9
+                      }
+                  ],
+    "TopCpu":  [
+                   {
+                       "Name":  "svchost",
+                       "Percent":  0.043
+                   },
+                   {
+                       "Name":  "System",
+                       "Percent":  0.031
+                   },
+                   {
+                       "Name":  "MsMpEng",
+                       "Percent":  0.028
+                   },
+                   {
+                       "Name":  "WmiPrvSE",
+                       "Percent":  0.016
+                   },
+                   {
+                       "Name":  "msedgewebview2",
+                       "Percent":  0.004
+                   },
+                   {
+                       "Name":  "sihost",
+                       "Percent":  0.004
+                   },
+                   {
+                       "Name":  "NgcIso",
+                       "Percent":  0.003
+                   },
+                   {
+                       "Name":  "powershell",
+                       "Percent":  0.003
+                   },
+                   {
+                       "Name":  "msedge",
+                       "Percent":  0.002
+                   },
+                   {
+                       "Name":  "dwm",
+                       "Percent":  0.002
+                   }
+               ]
+}

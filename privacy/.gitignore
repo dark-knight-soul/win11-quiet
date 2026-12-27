@@ -1,0 +1,8 @@
+# Файл состояния — снимок настроек конкретного компьютера; в репозиторий его не кладём.
+privacy-state.json
+privacy-state.json.bak
+privacy-state.json.tmp
+privacy-state.undone-*.json
+
+# Копии драйверов, которые делает Optimize-Windows.ps1 -Group DriverBackup
+drivers-backup-*/

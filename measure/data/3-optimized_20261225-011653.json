@@ -1,0 +1,127 @@
+{
+    "Label":  "3-optimized",
+    "TakenAt":  "2026-12-25T01:16:51",
+    "Windows":  "Майкрософт Windows 11 Pro, сборка 26300.10251",
+    "Processor":  "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "MemoryTotalGb":  31.1,
+    "UptimeMinutes":  6,
+    "Seconds":  180,
+    "MemoryUsedGb":  3.99,
+    "MemoryCommittedGb":  4.49,
+    "MemoryStandbyGb":  1.68,
+    "Processes":  134,
+    "Threads":  1855,
+    "ServicesRunning":  93,
+    "CpuPercent":  1.45,
+    "DiskWriteMb":  2,
+    "DiskReadMb":  5.2,
+    "NetSentKb":  0,
+    "NetReceivedKb":  31,
+    "SystemDriveUsedGb":  55.4,
+    "BootSeconds":  30.4,
+    "SevenZipMips":  null,
+    "TopMemory":  [
+                      {
+                          "Name":  "svchost",
+                          "Mb":  227
+                      },
+                      {
+                          "Name":  "MsMpEng",
+                          "Mb":  205
+                      },
+                      {
+                          "Name":  "NVDisplay.Container",
+                          "Mb":  152
+                      },
+                      {
+                          "Name":  "Secure System",
+                          "Mb":  133
+                      },
+                      {
+                          "Name":  "msedgewebview2",
+                          "Mb":  88
+                      },
+                      {
+                          "Name":  "powershell",
+                          "Mb":  77
+                      },
+                      {
+                          "Name":  "explorer",
+                          "Mb":  55
+                      },
+                      {
+                          "Name":  "StartMenuExperienceHost",
+                          "Mb":  45
+                      },
+                      {
+                          "Name":  "WmiPrvSE",
+                          "Mb":  42
+                      },
+                      {
+                          "Name":  "dwm",
+                          "Mb":  38
+                      },
+                      {
+                          "Name":  "SearchHost",
+                          "Mb":  36
+                      },
+                      {
+                          "Name":  "WidgetBoard",
+                          "Mb":  35
+                      },
+                      {
+                          "Name":  "GigabyteDownloadAssistant",
+                          "Mb":  26
+                      },
+                      {
+                          "Name":  "CrossDeviceResume",
+                          "Mb":  13
+                      },
+                      {
+                          "Name":  "ApplicationFrameHost",
+                          "Mb":  13
+                      }
+                  ],
+    "TopCpu":  [
+                   {
+                       "Name":  "System",
+                       "Percent":  0.688
+                   },
+                   {
+                       "Name":  "NVDisplay.Container",
+                       "Percent":  0.028
+                   },
+                   {
+                       "Name":  "MsMpEng",
+                       "Percent":  0.023
+                   },
+                   {
+                       "Name":  "svchost",
+                       "Percent":  0.019
+                   },
+                   {
+                       "Name":  "dwm",
+                       "Percent":  0.018
+                   },
+                   {
+                       "Name":  "WmiPrvSE",
+                       "Percent":  0.013
+                   },
+                   {
+                       "Name":  "sppsvc",
+                       "Percent":  0.008
+                   },
+                   {
+                       "Name":  "logi_lamparray_service.AMD64",
+                       "Percent":  0.008
+                   },
+                   {
+                       "Name":  "conhost",
+                       "Percent":  0.004
+                   },
+                   {
+                       "Name":  "csrss",
+                       "Percent":  0.003
+                   }
+               ]
+}

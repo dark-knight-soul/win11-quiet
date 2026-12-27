@@ -1,0 +1,127 @@
+{
+    "Label":  "2-updated",
+    "TakenAt":  "2026-12-25T00:21:29",
+    "Windows":  "Майкрософт Windows 11 Pro, сборка 26300.10251",
+    "Processor":  "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "MemoryTotalGb":  31.1,
+    "UptimeMinutes":  6,
+    "Seconds":  180,
+    "MemoryUsedGb":  4.33,
+    "MemoryCommittedGb":  4.89,
+    "MemoryStandbyGb":  2.13,
+    "Processes":  146,
+    "Threads":  2035,
+    "ServicesRunning":  93,
+    "CpuPercent":  0.74,
+    "DiskWriteMb":  28,
+    "DiskReadMb":  4.6,
+    "NetSentKb":  280,
+    "NetReceivedKb":  9422,
+    "SystemDriveUsedGb":  60.7,
+    "BootSeconds":  26.3,
+    "SevenZipMips":  null,
+    "TopMemory":  [
+                      {
+                          "Name":  "svchost",
+                          "Mb":  240
+                      },
+                      {
+                          "Name":  "MsMpEng",
+                          "Mb":  209
+                      },
+                      {
+                          "Name":  "NVDisplay.Container",
+                          "Mb":  151
+                      },
+                      {
+                          "Name":  "Secure System",
+                          "Mb":  133
+                      },
+                      {
+                          "Name":  "msedgewebview2",
+                          "Mb":  92
+                      },
+                      {
+                          "Name":  "powershell",
+                          "Mb":  81
+                      },
+                      {
+                          "Name":  "explorer",
+                          "Mb":  62
+                      },
+                      {
+                          "Name":  "msedge",
+                          "Mb":  55
+                      },
+                      {
+                          "Name":  "StartMenuExperienceHost",
+                          "Mb":  46
+                      },
+                      {
+                          "Name":  "SearchHost",
+                          "Mb":  41
+                      },
+                      {
+                          "Name":  "WmiPrvSE",
+                          "Mb":  41
+                      },
+                      {
+                          "Name":  "dwm",
+                          "Mb":  39
+                      },
+                      {
+                          "Name":  "OneDrive",
+                          "Mb":  37
+                      },
+                      {
+                          "Name":  "WidgetBoard",
+                          "Mb":  35
+                      },
+                      {
+                          "Name":  "GigabyteDownloadAssistant",
+                          "Mb":  26
+                      }
+                  ],
+    "TopCpu":  [
+                   {
+                       "Name":  "System",
+                       "Percent":  0.217
+                   },
+                   {
+                       "Name":  "NVDisplay.Container",
+                       "Percent":  0.044
+                   },
+                   {
+                       "Name":  "MsMpEng",
+                       "Percent":  0.029
+                   },
+                   {
+                       "Name":  "svchost",
+                       "Percent":  0.026
+                   },
+                   {
+                       "Name":  "WmiPrvSE",
+                       "Percent":  0.022
+                   },
+                   {
+                       "Name":  "msedge",
+                       "Percent":  0.019
+                   },
+                   {
+                       "Name":  "logi_lamparray_service.AMD64",
+                       "Percent":  0.006
+                   },
+                   {
+                       "Name":  "powershell",
+                       "Percent":  0.006
+                   },
+                   {
+                       "Name":  "services",
+                       "Percent":  0.003
+                   },
+                   {
+                       "Name":  "sihost",
+                       "Percent":  0.003
+                   }
+               ]
+}

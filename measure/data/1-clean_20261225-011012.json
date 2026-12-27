@@ -1,0 +1,127 @@
+{
+    "Label":  "1-clean",
+    "TakenAt":  "2026-12-25T01:10:11",
+    "Windows":  "Майкрософт Windows 11 Pro, сборка 26300.9457",
+    "Processor":  "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "MemoryTotalGb":  31.1,
+    "UptimeMinutes":  6,
+    "Seconds":  180,
+    "MemoryUsedGb":  3.32,
+    "MemoryCommittedGb":  2.93,
+    "MemoryStandbyGb":  1.44,
+    "Processes":  141,
+    "Threads":  1670,
+    "ServicesRunning":  91,
+    "CpuPercent":  0.3,
+    "DiskWriteMb":  1.7,
+    "DiskReadMb":  5.3,
+    "NetSentKb":  0,
+    "NetReceivedKb":  0,
+    "SystemDriveUsedGb":  39.3,
+    "BootSeconds":  19.6,
+    "SevenZipMips":  null,
+    "TopMemory":  [
+                      {
+                          "Name":  "svchost",
+                          "Mb":  236
+                      },
+                      {
+                          "Name":  "MsMpEng",
+                          "Mb":  206
+                      },
+                      {
+                          "Name":  "Secure System",
+                          "Mb":  129
+                      },
+                      {
+                          "Name":  "powershell",
+                          "Mb":  106
+                      },
+                      {
+                          "Name":  "msedgewebview2",
+                          "Mb":  97
+                      },
+                      {
+                          "Name":  "dwm",
+                          "Mb":  59
+                      },
+                      {
+                          "Name":  "WmiPrvSE",
+                          "Mb":  41
+                      },
+                      {
+                          "Name":  "msedge",
+                          "Mb":  41
+                      },
+                      {
+                          "Name":  "StartMenuExperienceHost",
+                          "Mb":  37
+                      },
+                      {
+                          "Name":  "explorer",
+                          "Mb":  33
+                      },
+                      {
+                          "Name":  "SearchHost",
+                          "Mb":  27
+                      },
+                      {
+                          "Name":  "OneDrive",
+                          "Mb":  27
+                      },
+                      {
+                          "Name":  "MpDefenderCoreService",
+                          "Mb":  9
+                      },
+                      {
+                          "Name":  "Memory Compression",
+                          "Mb":  9
+                      },
+                      {
+                          "Name":  "RuntimeBroker",
+                          "Mb":  7
+                      }
+                  ],
+    "TopCpu":  [
+                   {
+                       "Name":  "System",
+                       "Percent":  0.041
+                   },
+                   {
+                       "Name":  "svchost",
+                       "Percent":  0.022
+                   },
+                   {
+                       "Name":  "WmiPrvSE",
+                       "Percent":  0.017
+                   },
+                   {
+                       "Name":  "MsMpEng",
+                       "Percent":  0.016
+                   },
+                   {
+                       "Name":  "dwm",
+                       "Percent":  0.013
+                   },
+                   {
+                       "Name":  "conhost",
+                       "Percent":  0.008
+                   },
+                   {
+                       "Name":  "csrss",
+                       "Percent":  0.005
+                   },
+                   {
+                       "Name":  "wininit",
+                       "Percent":  0.002
+                   },
+                   {
+                       "Name":  "powershell",
+                       "Percent":  0.002
+                   },
+                   {
+                       "Name":  "services",
+                       "Percent":  0.002
+                   }
+               ]
+}

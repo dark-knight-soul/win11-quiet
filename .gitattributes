@@ -1,0 +1,11 @@
+# Переводы строк. Скрипты PowerShell — с переводами строк Windows (CRLF), тексты и данные — с LF.
+#
+# Про кодировку: файлы .ps1 и .psd1 хранятся в UTF-8 с меткой BOM. Windows PowerShell 5.1 читает
+# файл без BOM в старой кодировке Windows, и русский текст превращается в мусор (скрипт может
+# перестать разбираться). Git метку BOM не трогает — он хранит файл байт в байт. Сохранять её
+# при правке помогает .editorconfig (charset = utf-8-bom).
+* text=auto
+*.ps1  text eol=crlf
+*.psd1 text eol=crlf
+*.md   text eol=lf
+*.json text eol=lf
